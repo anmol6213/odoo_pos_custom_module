@@ -1,0 +1,12 @@
+<odoo>
+    <record id="view_account_account_form_inherit_last_codes" model="ir.ui.view">
+        <field name="name">account.account.form.last.codes</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='code']" position="after">
+                <field name="x_last_account_codes" readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
